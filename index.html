@@ -3,11 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium cars and trusted automotive services at Herat Auto Gallery.">
     <title>Herat Auto Gallery</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js"></script>
 </head>
 <body>
-    
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Herat Auto Gallery home">
+                <span class="brand-mark" aria-hidden="true">HA</span>
+                <span class="brand-name">Herat <strong>Auto Gallery</strong></span>
+            </a>
+
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+            <label class="nav-toggle-label" for="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="our cars.html">Our Cars</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a class="nav-cta" href="contact.html">Book a Viewing</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-backdrop" aria-hidden="true"></div>
+            <div class="hero-grid container">
+                <div class="hero-content">
+                    <p class="eyebrow"><span></span> Premium vehicles in Herat</p>
+                    <h1 id="hero-title">Drive the car<br>you <em>deserve.</em></h1>
+                    <p class="hero-copy">
+                        Explore a carefully selected collection of quality vehicles,
+                        honest pricing, and personal service you can trust.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="our cars.html">
+                            Explore Inventory
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="text-link" href="contact.html">Schedule a visit</a>
+                    </div>
+
+                    <dl class="hero-stats">
+                        <div>
+                            <dt>100+</dt>
+                            <dd>Quality vehicles</dd>
+                        </div>
+                        <div>
+                            <dt>4.9</dt>
+                            <dd>Customer rating</dd>
+                        </div>
+                        <div>
+                            <dt>7 days</dt>
+                            <dd>Easy support</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <aside class="featured-card" aria-label="Featured vehicle">
+                    <div class="featured-label">
+                        <span>Featured</span>
+                        <span>2025</span>
+                    </div>
+                    <div class="vehicle-name">
+                        <p>Luxury Collection</p>
+                        <h2>Mercedes-Benz C-Class</h2>
+                    </div>
+                    <a href="our cars.html" aria-label="View featured Mercedes-Benz C-Class">&rarr;</a>
+                </aside>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
